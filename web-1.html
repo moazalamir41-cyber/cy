@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HTML: أول صفحة ليك — CY</title>
+<meta name="description" content="HTML: أول صفحة ليك — الدرس 01 من مسار تطوير الويب على منصة CY.">
+<meta name="theme-color" content="#0a0f1e">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=1">
+<script>try{var t=localStorage.getItem("cy.theme");if(t==="light")document.documentElement.setAttribute("data-theme","light");var a=localStorage.getItem("cy.accent");if(a)document.documentElement.setAttribute("data-accent",a);}catch(e){}</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%234f46e5'/%3E%3Ctext x='32' y='43' font-size='26' font-family='system-ui,sans-serif' font-weight='700' fill='white' text-anchor='middle'%3ECY%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="index.html"><span class="logo">CY</span><span>منصة CY</span></a>
+    <button class="burger" id="burger" aria-label="القائمة">☰</button>
+    <nav class="menu" id="menu">
+      <a href="index.html">الرئيسية</a>
+      <a href="python.html">بايثون</a>
+      <a href="web.html" aria-current="page">تطوير الويب</a>
+      <a href="ai.html">الذكاء الاصطناعي</a>
+      <span class="swatches" role="group" aria-label="لون التمييز">
+        <button class="sw" data-accent="cyan" type="button" aria-pressed="true" aria-label="سماوي"></button>
+        <button class="sw" data-accent="pink" type="button" aria-pressed="false" aria-label="وردي"></button>
+        <button class="sw" data-accent="violet" type="button" aria-pressed="false" aria-label="بنفسجي"></button>
+      </span>
+      <button class="sound-toggle" id="fxToggle" type="button" aria-pressed="false" aria-label="الفراشات"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M12 12c-3-4-6-5-7.5-3S5 14 12 12Zm0 0c3-4 6-5 7.5-3S19 14 12 12Z"/><path d="M12 12v8"/></svg></button>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="تبديل الوضع">NOX</button>
+      <button class="sound-toggle" id="soundToggle" type="button" aria-pressed="false" aria-label="الصوت مقفول"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4V5Z"/><path d="m16 9 5 6"/><path d="m21 9-5 6"/></svg></button>
+      <a href="account.html">حسابي</a>
+      <a class="cta" href="assistant.html">اسأل المساعد</a>
+    </nav>
+  </div>
+</header>
+
+<section class="sec tight">
+  <div class="wrap">
+    <div class="crumb"><a href="index.html">الرئيسية</a> / <a href="web.html">تطوير الويب</a> / الدرس 01</div>
+    <div style="padding:18px 0 0">
+      <span class="tag ok">جاهز</span>
+      <h1>HTML: أول صفحة ليك</h1>
+      <p class="lead" style="margin-bottom:0">الدرس 01 من مسار تطوير الويب · وقت متوقع 12 دقيقة</p>
+    </div>
+  </div>
+</section>
+<section class="sec" style="padding-top:0">
+  <div class="wrap">
+    <div class="article">
+<p>كل صفحة بتفتحها على النت — بما فيها الصفحة اللي إنت فيها دلوقتي — مبنية بـ HTML. الدرس ده هيخليك تعمل صفحة بنفسك في 10 دقايق.</p>
+
+<h2>HTML يعني إيه؟</h2>
+<p>HTML اختصار <i>HyperText Markup Language</i>. هي مش لغة برمجة بالمعنى الحرفي، هي «لغة وصف»: بتقول للمتصفح إيه عنوان، وإيه فقرة، وإيه لينك. المتصفح بيقراها ويرسم الصفحة.</p>
+<p>الفكرة كلها في حاجة اسمها <b>وسم</b> (tag):</p>
+<pre><code>&lt;p&gt;ده نص فقرة&lt;/p&gt;</code></pre>
+<p>الوسم بيفتح <code>&lt;p&gt;</code> ويقفل <code>&lt;/p&gt;</code>، واللي بينهم هو المحتوى. في وسوم بتقفل نفسها زي الصور.</p>
+
+<h2>هيكل أي صفحة</h2>
+<pre><code>&lt;!doctype html&gt;
+&lt;html lang="ar" dir="rtl"&gt;
+  &lt;head&gt;
+    &lt;meta charset="utf-8"&gt;
+    &lt;title&gt;صفحتي الأولى&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;h1&gt;أهلاً&lt;/h1&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</code></pre>
+<ul>
+<li><code>&lt;!doctype html&gt;</code> بيقول للمتصفح: ده HTML حديث.</li>
+<li><code>dir="rtl"</code> بيخلي اتجاه الصفحة من اليمين للشمال (مهم للعربي).</li>
+<li><code>&lt;head&gt;</code> معلومات مش ظاهرة للمستخدم: عنوان التبويب، الترميز، ملفات الستايل.</li>
+<li><code>&lt;body&gt;</code> كل حاجة المستخدم بيشوفها.</li>
+</ul>
+
+<h2>العناوين والفقرات</h2>
+<pre><code>&lt;h1&gt;CY&lt;/h1&gt;
+&lt;h2&gt;اتعلم البرمجة&lt;/h2&gt;
+&lt;h3&gt;بايثون&lt;/h3&gt;
+&lt;p&gt;ده شرح بسيط في فقرة.&lt;/p&gt;</code></pre>
+<p><code>h1</code> أهم عنوان في الصفحة، ويفضّل واحد بس. بعد كده <code>h2</code> لأقسام، و<code>h3</code> لأقسام فرعية.</p>
+
+<h2>تأكيد الكلام: strong و em</h2>
+<pre><code>&lt;p&gt;ده &lt;strong&gt;مهم جدًا&lt;/strong&gt; وده &lt;em&gt;ملاحظة&lt;/em&gt;.&lt;/p&gt;</code></pre>
+<p><code>strong</code> تخنّ، و<code>em</code> مائل — والاتنين معناهم للمتصفح وقارئ الشاشة، مش شكل بس.</p>
+
+<h2>اللينكات والصور</h2>
+<pre><code>&lt;a href="https://example.com"&gt;افتح الموقع&lt;/a&gt;
+&lt;img src="photo.jpg" alt="صورة شخصية"&gt;</code></pre>
+<p><code>href</code> عنوان اللينك، و<code>src</code> مسار الصورة. <code>alt</code> نص بديل بيظهر لو الصورة مش حملت — وبيستخدمه قارئ الشاشة.</p>
+
+<h2>القوايم</h2>
+<pre><code>&lt;ul&gt;
+  &lt;li&gt;بايثون&lt;/li&gt;
+  &lt;li&gt;تطوير الويب&lt;/li&gt;
+&lt;/ul&gt;</code></pre>
+<p><code>ul</code> قايمة من غير ترتيب (نقط)، و<code>ol</code> قايمة مرقمة.</p>
+
+<h2>أول صفحة كاملة</h2>
+<pre><code>&lt;!doctype html&gt;
+&lt;html lang="ar" dir="rtl"&gt;
+&lt;head&gt;
+  &lt;meta charset="utf-8"&gt;
+  &lt;title&gt;أول صفحة ليا&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;أهلاً، أنا معاذ&lt;/h1&gt;
+  &lt;p&gt;بتعلم &lt;strong&gt;تطوير الويب&lt;/strong&gt; على منصة CY.&lt;/p&gt;
+  &lt;h2&gt;بذاكر إيه؟&lt;/h2&gt;
+  &lt;ul&gt;
+    &lt;li&gt;HTML&lt;/li&gt;
+    &lt;li&gt;CSS&lt;/li&gt;
+    &lt;li&gt;JavaScript&lt;/li&gt;
+  &lt;/ul&gt;
+  &lt;a href="https://example.com"&gt;موقع للتدريب&lt;/a&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+<p>احفظ الملف باسم <code>index.html</code> وافتحه بدبل كليك — هتلاقي صفحتك شغالة في المتصفح من غير إنترنت ولا أي برامج.</p>
+
+<h2>أخطاء شائعة</h2>
+<ul>
+<li>نسيان إغلاق الوسم: <code>&lt;p&gt;نص</code> من غير <code>&lt;/p&gt;</code>.</li>
+<li>كتابة الوسم بالعربي أو بمسافة جوه: <code>&lt; p &gt;</code> غلط.</li>
+<li>نسيان <code>dir="rtl"</code> فتطلع الصفحة العربية متلخبطة.</li>
+</ul>
+<div class="note">بعد الكويز، جرّب تعدّل الصفحة: غيّر العنوان، زوّد عنصر في القايمة، وحدّث المتصفح وشوف الفرق.</div>
+</div>
+    <section class="quiz" id="quiz" data-lesson="web-1">
+      <h3>اختبر نفسك</h3>
+      <p class="sub" style="margin-bottom:10px">4 أسئلة على الدرس، التصحيح فوري. لازم تجاوب كلهم عشان الدرس يتحسب خلص.</p>
+      <div id="quizBody"></div>
+      <div id="quizResult" class="fb"></div>
+    </section>
+    <div class="btns" style="margin-top:26px">
+      <a class="btn ghost" href="web.html">رجوع للمسار</a>
+      <a class="btn primary" href="ai-1.html">الدرس الجاي: الذكاء الاصطناعي</a>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="credit">إعداد: <b>م/ معاذ الأمير</b> — <a href="tel:+201062460483" dir="ltr">01062460483</a></div>
+    <div>© 2026 CY — تعلم البرمجة بالعربي</div>
+  </div>
+</footer>
+<script src="sound.js?v=1"></script>
+<script src="fx.js?v=1"></script>
+<script src="platform.js?v=1"></script>
+</body>
+</html>

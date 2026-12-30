@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CY — منصة تعلم البرمجة بالعربي</title>
+<meta name="description" content="CY: منصة تعليم برمجة عربية للمبتدئين — مسارات بايثون وتطوير الويب والذكاء الاصطناعي، دروس مكتوبة، كويزات، ومساعد ذكي. إعداد م/ معاذ الأمير.">
+<meta name="theme-color" content="#0a0f1e">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=1">
+<script>try{var t=localStorage.getItem("cy.theme");if(t==="light")document.documentElement.setAttribute("data-theme","light");var a=localStorage.getItem("cy.accent");if(a)document.documentElement.setAttribute("data-accent",a);}catch(e){}</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%234f46e5'/%3E%3Ctext x='32' y='43' font-size='26' font-family='system-ui,sans-serif' font-weight='700' fill='white' text-anchor='middle'%3ECY%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="index.html"><span class="logo">CY</span><span>منصة CY</span></a>
+    <button class="burger" id="burger" aria-label="القائمة">☰</button>
+    <nav class="menu" id="menu">
+      <a href="index.html" aria-current="page">الرئيسية</a>
+      <a href="python.html">بايثون</a>
+      <a href="web.html">تطوير الويب</a>
+      <a href="ai.html">الذكاء الاصطناعي</a>
+      <span class="swatches" role="group" aria-label="لون التمييز">
+        <button class="sw" data-accent="cyan" type="button" aria-pressed="true" aria-label="سماوي"></button>
+        <button class="sw" data-accent="pink" type="button" aria-pressed="false" aria-label="وردي"></button>
+        <button class="sw" data-accent="violet" type="button" aria-pressed="false" aria-label="بنفسجي"></button>
+      </span>
+      <button class="sound-toggle" id="fxToggle" type="button" aria-pressed="false" aria-label="الفراشات"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M12 12c-3-4-6-5-7.5-3S5 14 12 12Zm0 0c3-4 6-5 7.5-3S19 14 12 12Z"/><path d="M12 12v8"/></svg></button>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="تبديل الوضع">NOX</button>
+      <button class="sound-toggle" id="soundToggle" type="button" aria-pressed="false" aria-label="الصوت مقفول"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4V5Z"/><path d="m16 9 5 6"/><path d="m21 9-5 6"/></svg></button>
+      <a href="account.html">حسابي</a>
+      <a class="cta" href="assistant.html">اسأل المساعد</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <span class="eyebrow">منصة تعليم برمجة بالعربي · إعداد م/ معاذ الأمير</span>
+    <h1>اتعلم <span class="accent">البرمجة</span> من الصفر<br>بمساعد ذكي جنبك</h1>
+    <p class="lead">CY منصة للمبتدئين: مسارات مرتبة في بايثون وتطوير الويب والذكاء الاصطناعي، درس مكتوب بالكامل، كود تشغله وتجربه، كويز بعد كل درس، ومساعد ذكي تجاوبه في أي وقت.</p>
+    <div class="btns">
+      <a class="btn primary" href="assistant.html">اسأل المساعد دلوقتي</a>
+      <a class="btn ghost" href="#tracks">اختار مسار</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>3</b><span>مسارات</span></div>
+      <div class="stat"><b>3</b><span>دروس مكتوبة كاملة</span></div>
+      <div class="stat"><b>12</b><span>سؤال كويز</span></div>
+      <div class="stat"><b id="homeDone">0</b><span>دروس خلصتها</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="tracks">
+  <div class="wrap">
+    <h2>المسارات</h2>
+    <p class="sub">كل مسار بيبدأ من الصفر. اختار اللي يناسبك وابدأ من الدرس الأول.</p>
+    <div class="grid g3">
+      <a class="card hover" href="python.html">
+        <div class="icon">py</div>
+        <h3>بايثون من الصفر</h3>
+        <p>أول لغة تبدأ بيها. من أول <code>print</code> لحد مشروع صغير بيحل مشكلة حقيقية.</p>
+        <span class="tag ok">الدرس الأول جاهز</span>
+      </a>
+      <a class="card hover" href="web.html">
+        <div class="icon">web</div>
+        <h3>تطوير الويب</h3>
+        <p>HTML وCSS وJavaScript — تعمل صفحة كاملة بنفسك وتفهم كل سطر فيها.</p>
+        <span class="tag ok">الدرس الأول جاهز</span>
+      </a>
+      <a class="card hover" href="ai.html">
+        <div class="icon">AI</div>
+        <h3>الذكاء الاصطناعي</h3>
+        <p>بدون رياضيات معقدة: إزاي بيتعلم من البيانات، وإيه اللي لازم تحترمه.</p>
+        <span class="tag ok">الدرس الأول جاهز</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt">
+  <div class="wrap">
+    <div class="card" style="background:#080a0e;border-color:#222834">
+      <h2>المساعد الذكي</h2>
+      <p class="sub" style="margin-bottom:14px">واقف معاك في أي خطوة: يشرح مفهوم غامض، يفسّر رسالة خطأ، أو يديك تمرين. اسأله بالعربي عادي.</p>
+      <div class="grid g3" style="margin-bottom:18px">
+        <div class="card" style="background:var(--panel2)"><b>اشرح</b><p style="margin:6px 0 0">«يعني إيه متغير في بايثون؟»</p></div>
+        <div class="card" style="background:var(--panel2)"><b>صلّح</b><p style="margin:6px 0 0">«الكود ده بيطلع خطأ، ليه؟»</p></div>
+        <div class="card" style="background:var(--panel2)"><b>تمرّن</b><p style="margin:6px 0 0">«اديني تمرين سهل على الشروط»</p></div>
+      </div>
+      <a class="btn primary" href="assistant.html">افتح المساعد</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <h2>إزاي تتعلم هنا</h2>
+    <div class="grid g3">
+      <div class="card"><div class="icon">1</div><h3>اقرا الدرس</h3><p>شرح بالعربي، وكود حقيقي تقدر تجربه بنفسك.</p></div>
+      <div class="card"><div class="icon">2</div><h3>حل الكويز</h3><p>4 أسئلة بتصحيح فوري وتعليق على كل إجابة.</p></div>
+      <div class="card"><div class="icon">3</div><h3>اسأل المساعد</h3><p>أي حاجة واقفة معاك، اسأل وهيوضحها بطريقة تانية.</p></div>
+    </div>
+    <div class="note">تقدمك بيتحفظ في المتصفح بتاعك (مش على سيرفر)، فلو مسحت بيانات المتصفح بيرجع من الأول.</div>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="credit">إعداد: <b>م/ معاذ الأمير</b> — <a href="tel:+201062460483" dir="ltr">01062460483</a></div>
+    <div>© 2026 CY — تعلم البرمجة بالعربي</div>
+  </div>
+</footer>
+<script src="sound.js?v=1"></script>
+<script src="fx.js?v=1"></script>
+<script src="platform.js?v=1"></script>
+</body>
+</html>
